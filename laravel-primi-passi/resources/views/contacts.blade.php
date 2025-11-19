@@ -19,7 +19,7 @@
     <div class="d-flex justify-content-center pt-4">
         <div class="text-center">
             <h1 class="mb-4">Contact</h1>
-            <a href="/" class="btn btn-light">Torna alla home</a>
+            <a href="{{ route('home') }}" class="btn btn-light">Torna alla home</a>
         </div>
     </div>
 

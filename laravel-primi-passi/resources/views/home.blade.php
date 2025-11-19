@@ -19,8 +19,8 @@
 
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="/AboutUs">About us</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/contacts">contacts</a></li>
+                    <a class="nav-link" href="{{ route('AboutUs') }}">About us</a>
+                    <li class="nav-item"><a class="nav-link" href="{{ route('contacs') }}">contacts</a></li>
                 </ul>
             </div>
         </div>
